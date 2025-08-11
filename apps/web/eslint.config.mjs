@@ -35,8 +35,9 @@ const eslintConfig = [
       "next",
       "prettier",
       "next/typescript",
-      "plugin:@next/next/recommended",
+      "next/core-web-vitals",
       "plugin:prettier/recommended",
+      "plugin:@next/next/recommended",
     ],
     plugins: ["check-file", "prettier"],
     rules: {
@@ -61,6 +62,12 @@ const eslintConfig = [
         },
       ],
     },
+    overrides: [
+      {
+        files: ["*.ts", "*.tsx", "*.js"],
+        parser: "@typescript-eslint/parser",
+      },
+    ],
   }),
   ...storybook.configs["flat/recommended"],
 ];
