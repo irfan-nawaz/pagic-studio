@@ -24,6 +24,7 @@ const eslintIgnore = [
   "*.d.ts",
   "components/ui",
   "playwright-report/",
+  "storybook-static/",
 ];
 
 const eslintConfig = [

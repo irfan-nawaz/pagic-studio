@@ -1,13 +1,16 @@
 .next
-node_modules
-components/ui
-coverage
-__tests__
+.github
+.storybook/
+.prettierrc
+
 e2e
 stories
-.storybook/
-tests-examples/
-.github
+coverage
+__tests__
+node_modules
+components/ui
+storybook-static
+playwright-report
 
 
 *.min.js
@@ -16,4 +19,3 @@ tests-examples/
 *.config.*
 *.setup.*
 *.md
-.prettierrc
