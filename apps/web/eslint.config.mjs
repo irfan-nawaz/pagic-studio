@@ -23,6 +23,7 @@ const eslintIgnore = [
   "*.min.js",
   "*.d.ts",
   "components/ui",
+  "playwright-report/",
 ];
 
 const eslintConfig = [
